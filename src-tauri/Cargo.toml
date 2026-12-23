@@ -1,6 +1,6 @@
 [package]
 name = "cinetyr"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 description = "Cinetyr - Non-linear cinematic and PNG sequence video compositor for KeoH Game Suite"
 authors = ["KeoH"]
