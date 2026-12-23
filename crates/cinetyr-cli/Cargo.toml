@@ -1,0 +1,12 @@
+[package]
+name = "cinetyr-cli"
+version = "0.1.0"
+edition = "2021"
+description = "Headless CLI and stdio MCP server for Cinetyr"
+authors = ["KeoH"]
+license = "MIT"
+
+[dependencies]
+cinetyr-core = { path = "../cinetyr-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
