@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/KeoH/Cinetyr/compare/v0.2.0...v0.2.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* CI config ([a693816](https://github.com/KeoH/Cinetyr/commit/a6938162c09444a7d055d04d40a29b125555b702))
+
 ## [0.2.0](https://github.com/KeoH/Cinetyr/compare/v0.1.0...v0.2.0) (2026-12-23)
 
 
