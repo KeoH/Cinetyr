@@ -1,0 +1,18 @@
+# Node / Angular
+node_modules/
+dist/
+.angular/
+coverage/
+out-tsc/
+
+# Rust / Tauri
+target/
+src-tauri/binaries/ffmpeg-*
+src-tauri/gen/schemas/
+
+# OS / IDE
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/

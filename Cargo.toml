@@ -1,0 +1,12 @@
+[workspace]
+members = ["crates/cinetyr-core", "crates/cinetyr-cli", "src-tauri"]
+resolver = "2"
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+
+[profile.release]
+codegen-units = 4

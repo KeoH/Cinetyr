@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="glowMint" cx="28%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#38d9a9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38d9a9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="76%" cy="74%" r="46%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stripAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38d9a9"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="playGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Obsidian studio rounded badge -->
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="#131722" stroke="#333d54" stroke-width="12"/>
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="url(#glowMint)"/>
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="url(#glowAmber)"/>
+
+  <!-- Background stacked cinema frame -->
+  <rect x="116" y="88" width="308" height="214" rx="28" fill="#1a2030" stroke="#333d54" stroke-width="8" opacity="0.85"/>
+
+  <!-- Foreground stylized filmstrip -->
+  <rect x="86" y="132" width="340" height="260" rx="34" fill="#0d1017" stroke="url(#stripAccent)" stroke-width="12"/>
+
+  <!-- Top filmstrip sprockets -->
+  <rect x="120" y="156" width="32" height="22" rx="6" fill="#38d9a9" opacity="0.9"/>
+  <rect x="180" y="156" width="32" height="22" rx="6" fill="#2b354a"/>
+  <rect x="240" y="156" width="32" height="22" rx="6" fill="#38d9a9" opacity="0.55"/>
+  <rect x="300" y="156" width="32" height="22" rx="6" fill="#2b354a"/>
+  <rect x="360" y="156" width="32" height="22" rx="6" fill="#f59e0b" opacity="0.9"/>
+
+  <!-- Bottom filmstrip sprockets -->
+  <rect x="120" y="346" width="32" height="22" rx="6" fill="#f59e0b" opacity="0.8"/>
+  <rect x="180" y="346" width="32" height="22" rx="6" fill="#2b354a"/>
+  <rect x="240" y="346" width="32" height="22" rx="6" fill="#38d9a9" opacity="0.55"/>
+  <rect x="300" y="346" width="32" height="22" rx="6" fill="#2b354a"/>
+  <rect x="360" y="346" width="32" height="22" rx="6" fill="#38d9a9" opacity="0.9"/>
+
+  <!-- Active cinema viewport frame -->
+  <rect x="118" y="196" width="276" height="132" rx="18" fill="#171d2b" stroke="#2c364d" stroke-width="6"/>
+
+  <!-- Subtle timeline cut line -->
+  <line x1="196" y1="196" x2="196" y2="328" stroke="#38d9a9" stroke-width="4" opacity="0.45"/>
+
+  <!-- Play / cinematic keyframe triangle -->
+  <path d="M236 226 L306 262 L236 298 Z" fill="url(#playGrad)" stroke="#fef3c7" stroke-width="4" stroke-linejoin="round"/>
+</svg>
