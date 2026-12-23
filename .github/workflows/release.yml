@@ -1,5 +1,7 @@
 name: Release
 
+# Every push to main: tests, then release-please updates the "chore(main): release X.Y.Z" PR.
+# Merging that PR creates the vX.Y.Z tag and GitHub Release, and `bundle` attaches the Linux installers.
 on:
   push:
     branches: [main]
@@ -12,8 +14,16 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  test:
+    uses: ./.github/workflows/ci.yml
+    # A called workflow can't get more than its caller grants (the coverage job asks for these).
+    permissions:
+      contents: read
+      pull-requests: write
+
   release-please:
     name: Release PR
+    needs: test
     runs-on: ubuntu-24.04
     permissions:
       contents: write
@@ -22,6 +32,7 @@ jobs:
       release_created: ${{ steps.release.outputs.release_created }}
       tag_name: ${{ steps.release.outputs.tag_name }}
     steps:
+      # With GITHUB_TOKEN the release PR doesn't trigger ci.yml; a PAT in RELEASE_PLEASE_TOKEN does.
       - uses: googleapis/release-please-action@v5
         id: release
         with:
@@ -53,10 +64,8 @@ jobs:
         with:
           ref: ${{ needs.release-please.outputs.tag_name }}
 
-      - name: Install Linux dependencies
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf ffmpeg
+      - if: ${{ runner.os == 'Linux' }}
+        uses: ./.github/actions/setup-linux
 
       - uses: pnpm/action-setup@v4
 
